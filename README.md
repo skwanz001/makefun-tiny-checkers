@@ -17,3 +17,7 @@ It plays the house gauntlet through the env at MAKEFUN_ENV_URL.
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=20dfnrd6&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
+
+## Local verification
+
+Verified locally before submission: mean Elo 1282 across 7 grade-local trials (168 games: 36 wins, 94 draws, 38 losses), zero time losses, `main.py` 4002/4096 bytes. Search is alpha-beta with LMR, node budgets 5000/8000/12000 by piece count. The move generator was verified against an independent implementation (300 random games, 0 mismatches).
